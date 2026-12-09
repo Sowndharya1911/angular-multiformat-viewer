@@ -1,0 +1,4 @@
+bin/
+obj/
+# Angular build output created by "npm run build:azure"
+wwwroot/

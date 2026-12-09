@@ -1,0 +1,16 @@
+@import "../node_modules/@syncfusion/ej2-tailwind3-theme/styles/button/index.css";
+@import "../node_modules/@syncfusion/ej2-tailwind3-theme/styles/document-editor/index.css";
+@import "../node_modules/@syncfusion/ej2-tailwind3-theme/styles/document-editor-container/index.css";
+@import "../node_modules/@syncfusion/ej2-tailwind3-theme/styles/pdfviewer/index.css";
+@import "../node_modules/@syncfusion/ej2-tailwind3-theme/styles/pptxeditor/index.css";
+
+/* Hide Copy and Cut inside the Document Editor context menu */
+.e-contextmenu-wrapper #container_editor_contextmenu_copy,
+.e-contextmenu-wrapper #container_editor_contextmenu_cut {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
